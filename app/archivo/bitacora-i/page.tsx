@@ -1,0 +1,3 @@
+import Header from '../../Header';
+import '../archivo.css';
+export default function BitacoraI(){return <main className="archive-shell"><Header/><section className="archive-list"><article className="archive-item"><div className="bitacora-cover"><img src="/archivo/bitacora-i-portada.jpg" alt="Portada de Bitácora 2024-2025"/></div><div className="bitacora-copy"><span>Archivo / 01</span><h1>Bitácora<br/>2024-2025</h1><p>Coordenadas, registros y apuntes del proceso de articulación de Red Surtropías durante 2024 y 2025.</p><a className="download" href="/archivo/bitacora-i.pdf" download>Descargar PDF <b>↓</b></a></div></article></section></main>}
