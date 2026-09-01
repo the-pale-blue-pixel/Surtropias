@@ -26,8 +26,7 @@ jobs:
       - run: pnpm exec next build
         env:
           GITHUB_PAGES: 'true'
-          NEXT_PUBLIC_BASE_PATH: /Surtropias
-      - run: node scripts/fix-pages-paths.mjs
+          NEXT_PUBLIC_BASE_PATH: ''
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
