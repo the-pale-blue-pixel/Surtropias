@@ -8,6 +8,7 @@ import './selection.css';
 import './contacto/latest.css';
 import './navigation-final.css';
 import './pages-paths.css';
+import './home-editorial.css';
 import CursorField from './CursorField';
 import ScrollTop from './ScrollTop';
 const basePath=process.env.NEXT_PUBLIC_BASE_PATH??'';
